@@ -35,3 +35,4 @@
 /home/trema/Projects/Engine/obj/Debug/net10.0/Engine.pdb
 /home/trema/Projects/Engine/obj/Debug/net10.0/Engine.genruntimeconfig.cache
 /home/trema/Projects/Engine/obj/Debug/net10.0/ref/Engine.dll
+/home/trema/Projects/Engine/obj/Debug/net10.0/Engine.sourcelink.json
